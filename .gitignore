@@ -1,0 +1,4 @@
+# Compiled binary
+regex_replace
+*.o
+*.out
